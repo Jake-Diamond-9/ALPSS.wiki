@@ -1,7 +1,3 @@
 Welcome to the ALPSS wiki!
 
-TEST
-
-FOO
-
-BAR
+*THIS WIKI PAGE IS STILL IN DEVELOPMENT*
