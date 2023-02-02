@@ -1,6 +1,6 @@
 Welcome to the ALPSS wiki!
 
-**_THIS WIKI PAGE IS STILL IN DEVELOPMENT_**
+**_THIS WIKI IS STILL IN DEVELOPMENT_**
 
 ## Original Paper
 
