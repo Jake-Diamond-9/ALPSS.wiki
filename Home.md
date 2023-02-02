@@ -8,4 +8,6 @@ Welcome to the ALPSS wiki!
 
 [[4. ALPSS Program Workflow]]
 
-[[5. Explanation of Program Sub functions]]
+[[5. Explanation of Sub functions]]
+
+[[6. Explanation of User Input Variables]]
