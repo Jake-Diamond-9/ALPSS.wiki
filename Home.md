@@ -1,5 +1,7 @@
 Welcome to the ALPSS wiki!
 
+Wiki up to date for v1.1 only.
+
 [[1. Introduction]]
 
 [[2. Installation]]
