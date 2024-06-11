@@ -1,6 +1,6 @@
 Welcome to the ALPSS wiki!
 
-**WIKI UP TO DATE FOR v1.1 ONLY!**
+**SECTION 3. TUTORIALS IS NOT YET UPDATED FOR V1.2.X!**
 
 [[1. Introduction]]
 
